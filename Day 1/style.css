@@ -1,0 +1,37 @@
+body{
+    
+   
+    background-image: url(https://almablog-media.s3.ap-south-1.amazonaws.com/Untitled_1080_1080_px_1080_1080_px_1_940934ff87.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+    h1{
+    font-size: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    font-display: auto;
+    color: #e6fe05;
+    display: flex;
+    justify-content: center;
+    border: solid blanchedalmond;
+    border-radius: 35px;
+    border-width: 5px;
+    margin-left: 400px;
+    margin-right: 400px;
+}
+p{
+    font-size: 35px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: aliceblue;
+}
+/* li{
+    color: aliceblue;
+} */
+ol{
+    color: aliceblue;
+    font-size: 50px;
+    
+}
+
